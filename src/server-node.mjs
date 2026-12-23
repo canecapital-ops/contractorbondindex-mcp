@@ -3,7 +3,7 @@ import { createServer as createHttpServer } from "node:http";
 import { handleFetch } from "./handler.mjs";
 
 const PORT = Number(process.env.PORT || 8787);
-const HOST = process.env.HOST || "127.0.0.1";
+const HOST = process.env.HOST || "0.0.0.0";
 
 createHttpServer(async (req, res) => {
   try {
