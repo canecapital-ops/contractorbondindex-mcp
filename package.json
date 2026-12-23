@@ -1,0 +1,22 @@
+{
+  "name": "contractorbondindex-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Read-only MCP server (Streamable HTTP) for ContractorBondIndex contractor license, bond and insurance data.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server-node.mjs",
+    "test": "node test/verify.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/canecapital-ops/contractorbondindex-mcp.git"
+  }
+}

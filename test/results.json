@@ -1,0 +1,1478 @@
+{
+  "endpoint": "http://127.0.0.1:8787/mcp",
+  "ranAt": "Tue Dec 22 2026 19:41:12 GMT-0600 (Central Standard Time)",
+  "liveDataset": "HTTP 200 sha256 45c0304182a8f4ebbbc153e2037950855db673cf5372bb7a2f1a8abfb065d3c6",
+  "total": 288,
+  "passed": 288,
+  "failed": 0,
+  "mismatches": [],
+  "results": [
+    {
+      "name": "snapshot matches live public dataset",
+      "pass": true,
+      "detail": "HTTP 200 sha256 45c0304182a8f4ebbbc153e2037950855db673cf5372bb7a2f1a8abfb065d3c6"
+    },
+    {
+      "name": "premium band excellent present in site calculator source",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium band good present in site calculator source",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium band fair present in site calculator source",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6 tools listed",
+      "pass": true,
+      "detail": "compare_states,estimate_bond_premium,get_calculator_url,get_trade_insurance_ranges,list_coverage,lookup_state_requirements"
+    },
+    {
+      "name": "annotations read-only: list_coverage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "annotations read-only: lookup_state_requirements",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "annotations read-only: estimate_bond_premium",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "annotations read-only: get_trade_insurance_ranges",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "annotations read-only: compare_states",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "annotations read-only: get_calculator_url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: 13 states",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: 5 trades",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: application fee",
+      "pass": true,
+      "detail": "450 vs 450"
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: initial total",
+      "pass": true,
+      "detail": "650 vs 650"
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: renewal",
+      "pass": true,
+      "detail": "450 vs 450"
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: bond",
+      "pass": true,
+      "detail": "25000 vs 25000"
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: application fee",
+      "pass": true,
+      "detail": "450 vs 450"
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: initial total",
+      "pass": true,
+      "detail": "800 vs 800"
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: renewal",
+      "pass": true,
+      "detail": "700 vs 700"
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: bond",
+      "pass": true,
+      "detail": "25000 vs 25000"
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: application fee",
+      "pass": true,
+      "detail": "450 vs 450"
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: initial total",
+      "pass": true,
+      "detail": "650 vs 650"
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: renewal",
+      "pass": true,
+      "detail": "450 vs 450"
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: bond",
+      "pass": true,
+      "detail": "25000 vs 25000"
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: application fee",
+      "pass": true,
+      "detail": "45 vs 45"
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: initial total",
+      "pass": true,
+      "detail": "45 vs 45"
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: renewal",
+      "pass": true,
+      "detail": "45 vs 45"
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: bond",
+      "pass": true,
+      "detail": "0 vs 0"
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Texas\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: application fee",
+      "pass": true,
+      "detail": "115 vs 115"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: initial total",
+      "pass": true,
+      "detail": "115 vs 115"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: renewal",
+      "pass": true,
+      "detail": "75 vs 75"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: bond",
+      "pass": true,
+      "detail": "0 vs 0"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: application fee",
+      "pass": true,
+      "detail": "0 vs 0"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: initial total",
+      "pass": true,
+      "detail": "0 vs 0"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: renewal",
+      "pass": true,
+      "detail": "0 vs 0"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: bond",
+      "pass": true,
+      "detail": "0 vs 0"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: application fee",
+      "pass": true,
+      "detail": "75 vs 75"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: initial total",
+      "pass": true,
+      "detail": "75 vs 75"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: renewal",
+      "pass": true,
+      "detail": "75 vs 75"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: bond",
+      "pass": true,
+      "detail": "0 vs 0"
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: application fee",
+      "pass": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: initial total",
+      "pass": true,
+      "detail": "580 vs 580"
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: renewal",
+      "pass": true,
+      "detail": "480 vs 480"
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: bond",
+      "pass": true,
+      "detail": "7500 vs 7500"
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: application fee",
+      "pass": true,
+      "detail": "200 vs 200"
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: initial total",
+      "pass": true,
+      "detail": "780 vs 780"
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: renewal",
+      "pass": true,
+      "detail": "580 vs 580"
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: bond",
+      "pass": true,
+      "detail": "50000 vs 50000"
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: application fee",
+      "pass": true,
+      "detail": "125 vs 125"
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: initial total",
+      "pass": true,
+      "detail": "125 vs 125"
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: renewal",
+      "pass": true,
+      "detail": "125 vs 125"
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: bond",
+      "pass": true,
+      "detail": "25000 vs 25000"
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: application fee",
+      "pass": true,
+      "detail": "150.2 vs 150.2"
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: initial total",
+      "pass": true,
+      "detail": "150.2 vs 150.2"
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: renewal",
+      "pass": true,
+      "detail": "150.2 vs 150.2"
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: bond",
+      "pass": true,
+      "detail": "15000 vs 15000"
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: application fee",
+      "pass": true,
+      "detail": "300 vs 300"
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: initial total",
+      "pass": true,
+      "detail": "900 vs 900"
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: renewal",
+      "pass": true,
+      "detail": "600 vs 600"
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: bond",
+      "pass": true,
+      "detail": "1000 vs 1000"
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"Nevada\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: application fee",
+      "pass": true,
+      "detail": "75 vs 75"
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: initial total",
+      "pass": true,
+      "detail": "75 vs 75"
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: renewal",
+      "pass": true,
+      "detail": "75 vs 75"
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: bond",
+      "pass": true,
+      "detail": "175000 vs 175000"
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: llc extra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: verified date = dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: sources from dataset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"credit_tier\":\"good\"}: face",
+      "pass": true,
+      "detail": "25000 vs 25000"
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"credit_tier\":\"good\"}: good premium",
+      "pass": true,
+      "detail": "375-750 vs 375-750"
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"credit_tier\":\"good\"}: zero bond -> no estimate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"credit_tier\":\"good\"}: labeled illustrative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"credit_tier\":\"good\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"credit_tier\":\"good\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"credit_tier\":\"good\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"credit_tier\":\"good\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"credit_tier\":\"good\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"entity_type\":\"entity\",\"credit_tier\":\"excellent\"}: face",
+      "pass": true,
+      "detail": "125000 vs 125000"
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"entity_type\":\"entity\",\"credit_tier\":\"excellent\"}: excellent premium",
+      "pass": true,
+      "detail": "625-1875 vs 625-1875"
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"entity_type\":\"entity\",\"credit_tier\":\"excellent\"}: zero bond -> no estimate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"entity_type\":\"entity\",\"credit_tier\":\"excellent\"}: labeled illustrative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"entity_type\":\"entity\",\"credit_tier\":\"excellent\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"entity_type\":\"entity\",\"credit_tier\":\"excellent\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"entity_type\":\"entity\",\"credit_tier\":\"excellent\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"entity_type\":\"entity\",\"credit_tier\":\"excellent\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"CA\",\"entity_type\":\"entity\",\"credit_tier\":\"excellent\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"Texas\",\"trade\":\"electrician\"}: face",
+      "pass": true,
+      "detail": "0 vs 0"
+    },
+    {
+      "name": "premium {\"state\":\"Texas\",\"trade\":\"electrician\"}: zero bond -> no estimate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"Texas\",\"trade\":\"electrician\"}: labeled illustrative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"Texas\",\"trade\":\"electrician\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"Texas\",\"trade\":\"electrician\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"Texas\",\"trade\":\"electrician\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"Texas\",\"trade\":\"electrician\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"Texas\",\"trade\":\"electrician\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"WA\",\"trade\":\"electrician\"}: face",
+      "pass": true,
+      "detail": "15000 vs 15000"
+    },
+    {
+      "name": "premium {\"state\":\"WA\",\"trade\":\"electrician\"}: excellent premium",
+      "pass": true,
+      "detail": "100-225 vs 100-225"
+    },
+    {
+      "name": "premium {\"state\":\"WA\",\"trade\":\"electrician\"}: good premium",
+      "pass": true,
+      "detail": "225-450 vs 225-450"
+    },
+    {
+      "name": "premium {\"state\":\"WA\",\"trade\":\"electrician\"}: fair premium",
+      "pass": true,
+      "detail": "450-900 vs 450-900"
+    },
+    {
+      "name": "premium {\"state\":\"WA\",\"trade\":\"electrician\"}: zero bond -> no estimate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"WA\",\"trade\":\"electrician\"}: labeled illustrative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"WA\",\"trade\":\"electrician\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"WA\",\"trade\":\"electrician\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"WA\",\"trade\":\"electrician\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"WA\",\"trade\":\"electrician\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"WA\",\"trade\":\"electrician\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"California\",\"trade\":\"roofer\"}: face",
+      "pass": true,
+      "detail": "25000 vs 25000"
+    },
+    {
+      "name": "premium {\"state\":\"California\",\"trade\":\"roofer\"}: excellent premium",
+      "pass": true,
+      "detail": "125-375 vs 125-375"
+    },
+    {
+      "name": "premium {\"state\":\"California\",\"trade\":\"roofer\"}: good premium",
+      "pass": true,
+      "detail": "375-750 vs 375-750"
+    },
+    {
+      "name": "premium {\"state\":\"California\",\"trade\":\"roofer\"}: fair premium",
+      "pass": true,
+      "detail": "750-1500 vs 750-1500"
+    },
+    {
+      "name": "premium {\"state\":\"California\",\"trade\":\"roofer\"}: zero bond -> no estimate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"California\",\"trade\":\"roofer\"}: labeled illustrative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"California\",\"trade\":\"roofer\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"California\",\"trade\":\"roofer\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"California\",\"trade\":\"roofer\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"California\",\"trade\":\"roofer\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "premium {\"state\":\"California\",\"trade\":\"roofer\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"roofer\"}: GL range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"roofer\"}: WC range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"roofer\"}: illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"roofer\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"roofer\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"roofer\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"roofer\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"roofer\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"roofer\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"hvac\",\"state\":\"California\"}: GL range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"hvac\",\"state\":\"California\"}: WC range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"hvac\",\"state\":\"California\"}: illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"hvac\",\"state\":\"California\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"hvac\",\"state\":\"California\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"hvac\",\"state\":\"California\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"hvac\",\"state\":\"California\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"hvac\",\"state\":\"California\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"hvac\",\"state\":\"California\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"electrician\",\"state\":\"TX\"}: GL range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"electrician\",\"state\":\"TX\"}: WC range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"electrician\",\"state\":\"TX\"}: illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"electrician\",\"state\":\"TX\"}: calculator url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"electrician\",\"state\":\"TX\"}: has statutory/illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"electrician\",\"state\":\"TX\"}: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"electrician\",\"state\":\"TX\"}: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"electrician\",\"state\":\"TX\"}: has contractorbondindex.com link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ranges {\"trade\":\"electrician\",\"state\":\"TX\"}: structured has disclaimer + calculator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare CA: bond",
+      "pass": true,
+      "detail": "25000 vs 25000"
+    },
+    {
+      "name": "compare TX: bond",
+      "pass": true,
+      "detail": "0 vs 0"
+    },
+    {
+      "name": "compare WA: bond",
+      "pass": true,
+      "detail": "15000 vs 15000"
+    },
+    {
+      "name": "compare with uncovered state errors safely",
+      "pass": true,
+      "detail": "Need at least two covered states to compare. Not covered: Ohio. Covered: AZ, CA, CO, FL, GA, IL, NY, NC, TX, WA, MI, NV,"
+    },
+    {
+      "name": "calculator url state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator url trade",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "uncovered state returns error, no figures",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown trade rejected",
+      "pass": true,
+      "detail": "MCP error -32602: Input validation error: Invalid arguments for tool lookup_state_requirements: Invalid option: expected"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/arizona-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/california-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/colorado-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/florida-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/georgia-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/illinois-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/new-york-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/north-carolina-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/texas-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/washington-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/electrician-insurance-cost-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/plumber-insurance-cost-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/hvac-insurance-cost-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/roofer-insurance-cost-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/general-contractor-insurance-cost-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/michigan-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/nevada-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "link live https://contractorbondindex.com/oregon-contractor-license-bond-calculator/",
+      "pass": true,
+      "detail": "HTTP 200"
+    }
+  ],
+  "examples": {
+    "list_coverage": "ContractorBondIndex covers 13 states: Arizona (AZ), California (CA), Colorado (CO), Florida (FL), Georgia (GA), Illinois (IL), New York (NY), North Carolina (NC), Texas (TX), Washington (WA), Michigan (MI), Nevada (NV), Oregon (OR).\nTrades (5): Electrician [electrician], Plumber [plumber], HVAC [hvac], Roofer [roofer], General Contractor [general-contractor].\nStates not listed are not covered; do not estimate figures for them.\nData basis: license fees and bond amounts are statutory figures from state licensing boards; bond premiums and GL/workers' comp cost ranges are illustrative market estimates.\nSources: Arizona Registrar of Contractors (ROC) https://roc.az.gov/licensing-fees; https://roc.az.gov/bond-information; Contractors State License Board (CSLB) https://www.cslb.ca.gov/about_us/library/fees.aspx; https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx; Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD) https://dpo.colorado.gov/Electrical/Applications; https://dpo.colorado.gov/Plumbing/Applications; Florida DBPR — Construction Industry Licensing Board (CILB) https://www2.myfloridalicense.com/construction-industry/faqs/; https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf; Georgia State Licensing Board for Residential and Commercial General Contractors https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors; https://sos.ga.gov/how-to-guide-residential-contractors; Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB) https://idfpr.illinois.gov/profs/roof.html; https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html; NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page; https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry; North Carolina Licensing Board for General Contractors (NCLBGC) https://nclbgc.org/license-applicants/; https://nclbgc.org/classifications-and-limitations/; Texas Dept. of Licensing & Regulation (TDLR) & TSBPE https://www.tdlr.texas.gov/electricians/; https://www.tdlr.texas.gov/acr/; Washington Dept. of Labor & Industries (L&I) https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/; Michigan LARA Bureau of Construction Codes — Residential Builders https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees; https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals; Nevada State Contractors Board (NSCB) https://www.nvcontractorsboard.com/licensing/license-requirements/; https://www.nvcontractorsboard.com/licensing/bonds/; Oregon Construction Contractors Board (CCB) https://www.oregon.gov/ccb/Pages/CCB%20License.aspx\nLast verified: 2026-12-21 (dataset updated 2026-12-21)\nContractorBondIndex: https://contractorbondindex.com/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"California\",\"entity_type\":\"sole\"}": "California (sole owner) - ContractorBondIndex lookup\n- License cycle: 2 year(s) [statutory]\n- Application fee: $450 [statutory]\n- Initial license fee: $200 [statutory]; initial total (application + initial): $650\n- Renewal fee: $450 [statutory]\n- License bond amount: $25,000 [statutory (board-required)]\n- Board GL minimum recorded: $1,000,000 [board rule]\nBond rule: Mandatory $25,000 statutory contractor license bond for all active licenses. LLCs must also carry an additional $100,000 LLC Employee/Worker Bond.\nFee notes: C-10 Electrical active timely renewal adds $20 ($470 Sole / $720 Non-Sole). Fingerprinting adds $32 DOJ + $17 FBI + Live Scan rolling fee.\nSources: Contractors State License Board (CSLB) https://www.cslb.ca.gov/about_us/library/fees.aspx; https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/california-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"CA\",\"entity_type\":\"entity\"}": "California (LLC/corporation/partnership) - ContractorBondIndex lookup\n- License cycle: 2 year(s) [statutory]\n- Application fee: $450 [statutory]\n- Initial license fee: $350 [statutory]; initial total (application + initial): $800\n- Renewal fee: $700 [statutory]\n- License bond amount: $25,000 [statutory (board-required)]\n- Additional LLC bond: $100,000 [statutory]\n- Board GL minimum recorded: $1,000,000 [board rule]\nBond rule: Mandatory $25,000 statutory contractor license bond for all active licenses. LLCs must also carry an additional $100,000 LLC Employee/Worker Bond.\nFee notes: C-10 Electrical active timely renewal adds $20 ($470 Sole / $720 Non-Sole). Fingerprinting adds $32 DOJ + $17 FBI + Live Scan rolling fee.\nSources: Contractors State License Board (CSLB) https://www.cslb.ca.gov/about_us/library/fees.aspx; https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/california-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"CA\",\"trade\":\"electrician\"}": "California / Electrician (sole owner) - ContractorBondIndex lookup\n- License cycle: 2 year(s) [statutory]\n- Application fee: $450 [statutory]\n- Initial license fee: $200 [statutory]; initial total (application + initial): $650\n- Renewal fee: $450 [statutory]\n- License bond amount: $25,000 [statutory (board-required)]\n- Board GL minimum recorded: $1,000,000 [board rule]\nBond rule: Mandatory $25,000 statutory contractor license bond for all active licenses. LLCs must also carry an additional $100,000 LLC Employee/Worker Bond.\nTrade note: Class C-10 Electrical: $450 app + $200/$350 initial; renewal $470/$720\nFee notes: C-10 Electrical active timely renewal adds $20 ($470 Sole / $720 Non-Sole). Fingerprinting adds $32 DOJ + $17 FBI + Live Scan rolling fee.\nSources: Contractors State License Board (CSLB) https://www.cslb.ca.gov/about_us/library/fees.aspx; https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/california-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"Texas\"}": "Texas (sole owner) - ContractorBondIndex lookup\n- License cycle: 1 year(s) [statutory]\n- Application fee: $45 [statutory]\n- Initial license fee: $0 [statutory]; initial total (application + initial): $45\n- Renewal fee: $45 [statutory]\n- License bond amount: $0 [statutory rule (see bond rule)]\n- Board GL minimum recorded: $300,000 [board rule]\nBond rule: No statewide contractor license surety bond. Individual Texas cities (such as Austin, Dallas, Houston, or San Antonio) may require local permit/right-of-way bonds of $2,000–$10,000.\nFee notes: Texas has no statewide General Contractor license (municipal registration applies). TDLR Electrical Contractor is $45/yr; TDLR Air Conditioning & Refrigeration (HVAC) Contractor is $115 initial / $75 renewal.\nSources: Texas Dept. of Licensing & Regulation (TDLR) & TSBPE https://www.tdlr.texas.gov/electricians/; https://www.tdlr.texas.gov/acr/\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/texas-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"TX\",\"trade\":\"hvac\"}": "Texas / HVAC (sole owner) - ContractorBondIndex lookup\n- License cycle: 1 year(s) [statutory]\n- Application fee: $115 [statutory]\n- Initial license fee: $0 [statutory]; initial total (application + initial): $115\n- Renewal fee: $75 [statutory]\n- License bond amount: $0 [statutory rule (see bond rule)]\n- Board GL minimum recorded: $300,000 [board rule]\nBond rule: No statewide contractor license surety bond. Individual Texas cities (such as Austin, Dallas, Houston, or San Antonio) may require local permit/right-of-way bonds of $2,000–$10,000.\nTrade note: TDLR ACR Contractor: $115 initial / $75 annual renewal; $300k GL (Class A) or $100k (Class B)\nFee notes: Texas has no statewide General Contractor license (municipal registration applies). TDLR Electrical Contractor is $45/yr; TDLR Air Conditioning & Refrigeration (HVAC) Contractor is $115 initial / $75 renewal.\nSources: Texas Dept. of Licensing & Regulation (TDLR) & TSBPE https://www.tdlr.texas.gov/electricians/; https://www.tdlr.texas.gov/acr/\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/texas-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"TX\",\"trade\":\"general-contractor\"}": "Texas / General Contractor (sole owner) - ContractorBondIndex lookup\n- License cycle: 1 year(s) [statutory]\n- Application fee: $0 [statutory]\n- Initial license fee: $0 [statutory]; initial total (application + initial): $0\n- Renewal fee: $0 [statutory]\n- License bond amount: $0 [statutory rule (see bond rule)]\n- Board GL minimum recorded: $300,000 [board rule]\nBond rule: No statewide contractor license surety bond. Individual Texas cities (such as Austin, Dallas, Houston, or San Antonio) may require local permit/right-of-way bonds of $2,000–$10,000.\nTrade note: No statewide TX GC license ($0 state fee); check local city registration ($50–$150 typical)\nFee notes: Texas has no statewide General Contractor license (municipal registration applies). TDLR Electrical Contractor is $45/yr; TDLR Air Conditioning & Refrigeration (HVAC) Contractor is $115 initial / $75 renewal.\nSources: Texas Dept. of Licensing & Regulation (TDLR) & TSBPE https://www.tdlr.texas.gov/electricians/; https://www.tdlr.texas.gov/acr/\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/texas-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"TX\",\"trade\":\"plumber\"}": "Texas / Plumber (sole owner) - ContractorBondIndex lookup\n- License cycle: 1 year(s) [statutory]\n- Application fee: $75 [statutory]\n- Initial license fee: $0 [statutory]; initial total (application + initial): $75\n- Renewal fee: $75 [statutory]\n- License bond amount: $0 [statutory rule (see bond rule)]\n- Board GL minimum recorded: $300,000 [board rule]\nBond rule: No statewide contractor license surety bond. Individual Texas cities (such as Austin, Dallas, Houston, or San Antonio) may require local permit/right-of-way bonds of $2,000–$10,000.\nTrade note: TSBPE Responsible Master Plumber: $300,000 minimum commercial GL required on file\nFee notes: Texas has no statewide General Contractor license (municipal registration applies). TDLR Electrical Contractor is $45/yr; TDLR Air Conditioning & Refrigeration (HVAC) Contractor is $115 initial / $75 renewal.\nSources: Texas Dept. of Licensing & Regulation (TDLR) & TSBPE https://www.tdlr.texas.gov/electricians/; https://www.tdlr.texas.gov/acr/\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/texas-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"Arizona\",\"trade\":\"electrician\"}": "Arizona / Electrician (sole owner) - ContractorBondIndex lookup\n- License cycle: 2 year(s) [statutory]\n- Application fee: $100 [statutory]\n- Initial license fee: $480 [statutory]; initial total (application + initial): $580\n- Renewal fee: $480 [statutory]\n- License bond amount: $7,500 [statutory (board-required)]\n- Board GL minimum recorded: $1,000,000 [board rule]\nBond rule: Mandatory volume-based bond schedule: Commercial General scales from $5,000 (<=$150k) to $15,000 ($150k–$500k), $25,000 ($500k–$1M), $50,000 ($1M–$5M), $75,000 ($5M–$10M), and $100,000 (>$10M). Residential General is $9,000 (<$750k) or $15,000 (>=$750k).\nTrade note: AZ ROC Specialty Commercial (C-11) $580 initial or Dual (CR-11) $850 initial\nFee notes: 2-year ROC totals: General Commercial $780 ($580 renewal); Specialty Commercial $580 ($480 renewal); General Residential $870 incl. $370 Recovery Fund ($590 renewal); General Dual $1,050 ($750 renewal). Exams: $61 SRE + $66 PSI trade exam.\nSources: Arizona Registrar of Contractors (ROC) https://roc.az.gov/licensing-fees; https://roc.az.gov/bond-information\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/arizona-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"AZ\",\"trade\":\"general-contractor\",\"annual_revenue_usd\":2000000}": "Arizona / General Contractor (sole owner) - ContractorBondIndex lookup\n- License cycle: 2 year(s) [statutory]\n- Application fee: $200 [statutory]\n- Initial license fee: $580 [statutory]; initial total (application + initial): $780\n- Renewal fee: $580 [statutory]\n- License bond amount: $50,000 [statutory (board-required)]\n- Board GL minimum recorded: $1,000,000 [board rule]\nBond rule: Mandatory volume-based bond schedule: Commercial General scales from $5,000 (<=$150k) to $15,000 ($150k–$500k), $25,000 ($500k–$1M), $50,000 ($1M–$5M), $75,000 ($5M–$10M), and $100,000 (>$10M). Residential General is $9,000 (<$750k) or $15,000 (>=$750k).\nTrade note: AZ ROC General Commercial (B-1/B-2): $780 initial / $580 renewal; Dual (KB-1/KB-2): $1,050 initial\nFee notes: 2-year ROC totals: General Commercial $780 ($580 renewal); Specialty Commercial $580 ($480 renewal); General Residential $870 incl. $370 Recovery Fund ($590 renewal); General Dual $1,050 ($750 renewal). Exams: $61 SRE + $66 PSI trade exam.\nNote: Arizona general-contractor bond is volume-based; amount shown is for annual revenue of $2,000,000 using the site calculator's commercial-general schedule.\nSources: Arizona Registrar of Contractors (ROC) https://roc.az.gov/licensing-fees; https://roc.az.gov/bond-information\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/arizona-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"Illinois\",\"trade\":\"roofer\"}": "Illinois / Roofer (sole owner) - ContractorBondIndex lookup\n- License cycle: 2 year(s) [statutory]\n- Application fee: $125 [statutory]\n- Initial license fee: $0 [statutory]; initial total (application + initial): $125\n- Renewal fee: $125 [statutory]\n- License bond amount: $25,000 [statutory (board-required)]\n- Board GL minimum recorded: $500,000 [board rule]\nBond rule: Mandatory for Illinois Roofing Contractors (68 Ill. Admin. Code § 1460.30): $10,000 continuous surety bond (Limited residential) or $25,000 continuous surety bond (Unlimited commercial & residential). Local city GC bonds vary.\nTrade note: Statewide IDFPR Roofing License: $125 app fee; $10k (Limited) or $25k (Unlimited) surety bond + $250k/$500k GL\nFee notes: Illinois licenses Roofing Contractors statewide via IDFPR ($125 application fee) and Plumbers via IDPH. General Contractors are licensed locally (e.g., Chicago DOB Class E $300 up to $500k projects, scaling to Class A $2,000–$3,500).\nSources: Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB) https://idfpr.illinois.gov/profs/roof.html; https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/illinois-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"Washington\",\"trade\":\"electrician\"}": "Washington / Electrician (sole owner) - ContractorBondIndex lookup\n- License cycle: 2 year(s) [statutory]\n- Application fee: $150.20 [statutory]\n- Initial license fee: $0 [statutory]; initial total (application + initial): $150.20\n- Renewal fee: $150.20 [statutory]\n- License bond amount: $15,000 [statutory (board-required)]\n- Board GL minimum recorded: $250,000 [board rule]\nBond rule: Mandatory Washington Continuous Contractor Surety Bond: $30,000 for General Contractors and $15,000 for Specialty Contractors (updated under HB 1534).\nTrade note: WA L&I Electrical Contractor license (separate from general construction registration) + $4,000 electrical bond / L&I rules\nFee notes: Official WA L&I 2-year Contractor Registration fee is $150.20. Electrical and Plumbing contractors hold separate trade licenses with additional L&I exam/licensing rules.\nSources: Washington Dept. of Labor & Industries (L&I) https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/washington-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"Nevada\"}": "Nevada (sole owner) - ContractorBondIndex lookup\n- License cycle: 2 year(s) [statutory]\n- Application fee: $300 [statutory]\n- Initial license fee: $600 [statutory]; initial total (application + initial): $900\n- Renewal fee: $600 [statutory]\n- License bond amount: $1,000 [statutory (board-required)]\n- Board GL minimum recorded: $0 (none recorded) [board rule]\nBond rule: The NSCB sets the contractor license bond at approval, from $1,000 to $500,000, based on license type, monetary limit, financial responsibility, experience and character. The calculator uses the $1,000 statutory floor, so actual bond premiums are often higher.\nFee notes: NSCB license application brochure: one-time non-refundable application fee of $300, plus a $600 biennial license fee upon approval. Exam fees are paid separately to PSI.\nSources: Nevada State Contractors Board (NSCB) https://www.nvcontractorsboard.com/licensing/license-requirements/; https://www.nvcontractorsboard.com/licensing/bonds/\nLast verified: 2026-12-21 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/nevada-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup {\"state\":\"north carolina\",\"trade\":\"general-contractor\"}": "North Carolina / General Contractor (sole owner) - ContractorBondIndex lookup\n- License cycle: 1 year(s) [statutory]\n- Application fee: $75 [statutory]\n- Initial license fee: $0 [statutory]; initial total (application + initial): $75\n- Renewal fee: $75 [statutory]\n- License bond amount: $175,000 [statutory rule (see bond rule)]\n- Board GL minimum recorded: $1,000,000 [board rule]\nBond rule: Optional in lieu of working capital/net worth: Limited requires $17,000 working capital (or $80,000 net worth) OR a $175,000 surety bond; Intermediate allows a $500,000 bond; Unlimited allows a $1,000,000 bond.\nTrade note: NCLBGC Limited ($75/yr), Intermediate ($100/yr), or Unlimited ($125/yr); surety bond optional in lieu of working capital\nFee notes: Annual NCLBGC fees by tier (NCAC Title 21 Ch. 12A .0304): Limited $75 (projects up to $750k), Intermediate $100 (up to $1.5M), Unlimited $125 (no limit). Exam fee up to $100.\nSources: North Carolina Licensing Board for General Contractors (NCLBGC) https://nclbgc.org/license-applicants/; https://nclbgc.org/classifications-and-limitations/\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/north-carolina-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "premium {\"state\":\"CA\",\"credit_tier\":\"good\"}": "California bond premium - ILLUSTRATIVE ESTIMATE\n- Bond face amount: $25,000 [statutory bond amount]\n- good credit: $375-$750/yr (1.5%-3% of bond) [illustrative estimate]\nPremium rate bands: ContractorBondIndex calculator methodology (site source src/lib/calculator.ts); illustrative market estimate, not a board figure and not a row in the public dataset.\nSources: Contractors State License Board (CSLB) https://www.cslb.ca.gov/about_us/library/fees.aspx; https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/california-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "premium {\"state\":\"CA\",\"entity_type\":\"entity\",\"credit_tier\":\"excellent\"}": "California bond premium - ILLUSTRATIVE ESTIMATE\n- Bond face amount: $25,000 [statutory bond amount] + LLC bond $100,000 [statutory]\n- excellent credit: $625-$1,875/yr (0.5%-1.5% of bond) [illustrative estimate]\nPremium rate bands: ContractorBondIndex calculator methodology (site source src/lib/calculator.ts); illustrative market estimate, not a board figure and not a row in the public dataset.\nSources: Contractors State License Board (CSLB) https://www.cslb.ca.gov/about_us/library/fees.aspx; https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/california-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "premium {\"state\":\"Texas\",\"trade\":\"electrician\"}": "Texas / Electrician bond premium - ILLUSTRATIVE ESTIMATE\n- Bond face amount: $0 [statutory bond amount]\n- No statewide bond amount recorded; no premium estimated.\nPremium rate bands: ContractorBondIndex calculator methodology (site source src/lib/calculator.ts); illustrative market estimate, not a board figure and not a row in the public dataset.\nNote: No statewide bond amount is recorded for this selection, so no premium is estimated. Local or project bonds may still apply; see the bond rule.\nSources: Texas Dept. of Licensing & Regulation (TDLR) & TSBPE https://www.tdlr.texas.gov/electricians/; https://www.tdlr.texas.gov/acr/\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/texas-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "premium {\"state\":\"WA\",\"trade\":\"electrician\"}": "Washington / Electrician bond premium - ILLUSTRATIVE ESTIMATE\n- Bond face amount: $15,000 [statutory bond amount]\n- excellent credit: $100-$225/yr (0.5%-1.5% of bond) [illustrative estimate]\n- good credit: $225-$450/yr (1.5%-3% of bond) [illustrative estimate]\n- fair credit: $450-$900/yr (3%-6% of bond) [illustrative estimate]\nPremium rate bands: ContractorBondIndex calculator methodology (site source src/lib/calculator.ts); illustrative market estimate, not a board figure and not a row in the public dataset.\nSources: Washington Dept. of Labor & Industries (L&I) https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/washington-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "premium {\"state\":\"California\",\"trade\":\"roofer\"}": "California / Roofer bond premium - ILLUSTRATIVE ESTIMATE\n- Bond face amount: $25,000 [statutory bond amount]\n- excellent credit: $125-$375/yr (0.5%-1.5% of bond) [illustrative estimate]\n- good credit: $375-$750/yr (1.5%-3% of bond) [illustrative estimate]\n- fair credit: $750-$1,500/yr (3%-6% of bond) [illustrative estimate]\nPremium rate bands: ContractorBondIndex calculator methodology (site source src/lib/calculator.ts); illustrative market estimate, not a board figure and not a row in the public dataset.\nSources: Contractors State License Board (CSLB) https://www.cslb.ca.gov/about_us/library/fees.aspx; https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/california-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "ranges {\"trade\":\"roofer\"}": "Roofer insurance cost ranges - ILLUSTRATIVE ESTIMATES (risk tier: High)\n- General liability: $140-$350/month [illustrative estimate]\n- Workers' comp rate: $11-$26 per $100 of payroll [illustrative estimate]\n- Typical limits: $1,000,000 per occurrence / $2,000,000 aggregate\nSources: none listed in dataset\nLast verified: not stated for this row (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/roofer-insurance-cost-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "ranges {\"trade\":\"hvac\",\"state\":\"California\"}": "HVAC insurance cost ranges - ILLUSTRATIVE ESTIMATES (risk tier: Moderate-High)\n- General liability: $70-$185/month [illustrative estimate]\n- Workers' comp rate: $3-$7.20 per $100 of payroll [illustrative estimate]\n- Typical limits: $1,000,000 per occurrence / $2,000,000 aggregate\nCalifornia GL rule: Mandatory for LLCs ($1,000,000 minimum for up to 5 personnel, scaling up to $5,000,000); not statutorily required by CSLB for sole proprietors/corporations, though $1M/$2M is standard for contracts.\nCalifornia WC rule: Mandatory for all contractors with employees, AND mandatory regardless of employees for C-8 Concrete, C-20 HVAC, C-22 Asbestos, C-39 Roofing, and D-49 Tree Service.\nTrade note: Class C-20 HVAC: $450 app + $200/$350 initial; Workers' Comp mandatory even with 0 employees\nSources: Contractors State License Board (CSLB) https://www.cslb.ca.gov/about_us/library/fees.aspx; https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/hvac-insurance-cost-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "ranges {\"trade\":\"electrician\",\"state\":\"TX\"}": "Electrician insurance cost ranges - ILLUSTRATIVE ESTIMATES (risk tier: Moderate)\n- General liability: $55-$145/month [illustrative estimate]\n- Workers' comp rate: $2.20-$5.50 per $100 of payroll [illustrative estimate]\n- Typical limits: $1,000,000 per occurrence / $2,000,000 aggregate\nTexas GL rule: Mandatory for state-licensed trades: TDLR Electrical Contractors require $300,000 per occurrence / $600,000 aggregate / $300,000 products & completed operations; TDLR Class A HVAC requires $300,000 per occurrence / $300,000 aggregate; TSBPE Responsible Master Plumbers require $300,000 commercial GL.\nTexas WC rule: Texas does not mandate Workers' Comp for most private employers, EXCEPT TDLR Electrical Contractors must carry Workers' Compensation (or approved statutory compliance) and public-works contracts require it.\nTrade note: TDLR Electrical Contractor: $45 initial / $45 annual renewal; $300k/$600k GL + Workers' Comp required\nSources: Texas Dept. of Licensing & Regulation (TDLR) & TSBPE https://www.tdlr.texas.gov/electricians/; https://www.tdlr.texas.gov/acr/\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/electrician-insurance-cost-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "compare CA/TX/WA electrician": "Comparison for Electrician (sole owner):\n- California: initial total $650 [statutory], renewal $450 per 2-yr cycle [statutory], bond $25,000 [statutory bond amount]. Calculator: https://contractorbondindex.com/california-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\n- Texas: initial total $45 [statutory], renewal $45 per 1-yr cycle [statutory], bond $0 [statutory bond amount]. Calculator: https://contractorbondindex.com/texas-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\n- Washington: initial total $150.20 [statutory], renewal $150.20 per 2-yr cycle [statutory], bond $15,000 [statutory bond amount]. Calculator: https://contractorbondindex.com/washington-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nSources: Contractors State License Board (CSLB) https://www.cslb.ca.gov/about_us/library/fees.aspx; https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx; Texas Dept. of Licensing & Regulation (TDLR) & TSBPE https://www.tdlr.texas.gov/electricians/; https://www.tdlr.texas.gov/acr/; Washington Dept. of Labor & Industries (L&I) https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCompare: https://contractorbondindex.com/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "get_calculator_url TX plumber": "Texas calculator: https://contractorbondindex.com/texas-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nPlumber insurance calculator: https://contractorbondindex.com/plumber-insurance-cost-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nSources: Texas Dept. of Licensing & Regulation (TDLR) & TSBPE https://www.tdlr.texas.gov/electricians/; https://www.tdlr.texas.gov/acr/\nLast verified: 2026-12-20 (dataset updated 2026-12-21)\nCalculator: https://contractorbondindex.com/texas-contractor-license-bond-calculator/?utm_source=contractorbondindex-plugin&utm_medium=mcp\nDisclaimer: Informational only, not legal, licensing, insurance or financial advice. Confirm current requirements with the licensing board and get quotes from licensed providers. Provided as-is by ContractorBondIndex (Cane Capital LLC).",
+    "lookup Ohio (not covered)": "\"Ohio\" is not covered by ContractorBondIndex. Covered states: Arizona (AZ), California (CA), Colorado (CO), Florida (FL), Georgia (GA), Illinois (IL), New York (NY), North Carolina (NC), Texas (TX), Washington (WA), Michigan (MI), Nevada (NV), Oregon (OR). No figures are available for other states; do not estimate them. See https://contractorbondindex.com/?utm_source=contractorbondindex-plugin&utm_medium=mcp"
+  }
+}

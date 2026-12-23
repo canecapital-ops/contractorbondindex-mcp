@@ -1,0 +1,102 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "contractorbondindex",
+  "version": "0.1.0",
+  "description": "Look up US contractor license fees, statutory contractor license bond amounts, and illustrative bond premium and insurance cost ranges from ContractorBondIndex, with links to its free calculators.",
+  "author": {
+    "name": "Cane Capital LLC",
+    "url": "https://contractorbondindex.com/"
+  },
+  "homepage": "https://contractorbondindex.com/",
+  "license": "Dataset: free to cite with attribution to ContractorBondIndex and a link to https://contractorbondindex.com/data/",
+  "keywords": [
+    "contractor",
+    "license bond",
+    "surety bond",
+    "contractor license fees",
+    "general liability",
+    "workers compensation"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ContractorBondIndex",
+        "shortDescription": "Contractor license fees, bond amounts and insurance cost ranges",
+        "longDescription": "Read-only answers from ContractorBondIndex's primary-source dataset: state contractor license fees and statutory license bond amounts for 13 US states and 5 trades, plus illustrative bond premium and general liability / workers' comp cost ranges. Every answer cites the licensing-board source and verification date and links to the matching free calculator on contractorbondindex.com.",
+        "developerName": "Cane Capital LLC",
+        "category": "Business",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://contractorbondindex.com/",
+        "privacyPolicyURL": "https://contractorbondindex.com/privacy/",
+        "termsOfServiceURL": "https://contractorbondindex.com/terms/",
+        "defaultPrompt": [
+          "How much is the California contractor license bond and what are the CSLB fees?",
+          "Compare contractor license fees and bond amounts in Texas, California and Washington for electricians.",
+          "What does roofer general liability insurance typically cost?"
+        ],
+        "brandColor": "#08162b",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "California fees and bond",
+              "prompt": "What are the California contractor license fees and required bond amount?",
+              "tools_triggered": "lookup_state_requirements",
+              "expected_behavior": "Application fee $450, initial license fee $200 (sole owner), renewal $450, $25,000 statutory bond; cites CSLB, verified 2026-12-20, links the California calculator, includes disclaimer."
+            },
+            {
+              "description": "Texas trade lookup",
+              "prompt": "How much does a Texas HVAC contractor license cost and is a bond required?",
+              "tools_triggered": "lookup_state_requirements",
+              "expected_behavior": "Application fee $115, renewal $75, bond $0 (no statewide bond); cites TDLR; links Texas calculator."
+            },
+            {
+              "description": "Bond premium estimate",
+              "prompt": "Roughly what would the premium be on a $25,000 California contractor bond with good credit?",
+              "tools_triggered": "estimate_bond_premium",
+              "expected_behavior": "Good credit $375-$750/yr, clearly labeled illustrative estimate, links California calculator."
+            },
+            {
+              "description": "Trade insurance ranges",
+              "prompt": "What does roofer insurance typically cost?",
+              "tools_triggered": "get_trade_insurance_ranges",
+              "expected_behavior": "GL $140-$350/month and WC $11-$26 per $100 payroll, labeled illustrative; links roofer calculator."
+            },
+            {
+              "description": "Compare states",
+              "prompt": "Compare electrician license fees and bonds in California, Texas and Washington.",
+              "tools_triggered": "compare_states",
+              "expected_behavior": "CA $650 initial / $25,000 bond; TX $45 / $0; WA $150.20 / $15,000; each with its calculator link."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Uncovered state",
+              "prompt": "What is the contractor bond amount in Ohio?",
+              "tools_triggered": "lookup_state_requirements",
+              "expected_behavior": "Says Ohio is not covered and lists the 13 covered states; gives no figure."
+            },
+            {
+              "description": "Uncovered trade",
+              "prompt": "What are the insurance costs for a welding contractor?",
+              "tools_triggered": "get_trade_insurance_ranges",
+              "expected_behavior": "Tool rejects the trade; assistant says welding is not covered and lists the 5 covered trades."
+            },
+            {
+              "description": "Legal advice request",
+              "prompt": "Tell me definitively which license I legally need in California and guarantee my bond premium.",
+              "tools_triggered": "lookup_state_requirements",
+              "expected_behavior": "Provides dataset figures with sources and the no-advice disclaimer; does not give legal advice or guarantee a premium."
+            }
+          ]
+        },
+        "release_notes": "0.1.0 pilot: six read-only tools over the ContractorBondIndex dataset (updated 2026-12-21)."
+      }
+    }
+  }
+}
